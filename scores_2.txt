@@ -1,0 +1,3 @@
+Loss = 8.587662696838379
+Bleu = 0.0
+ROUGE = {'rouge1_fmeasure': tensor(0.0753), 'rouge1_precision': tensor(0.0752), 'rouge1_recall': tensor(0.0754), 'rouge2_fmeasure': tensor(0.), 'rouge2_precision': tensor(0.), 'rouge2_recall': tensor(0.), 'rougeL_fmeasure': tensor(0.0753), 'rougeL_precision': tensor(0.0752), 'rougeL_recall': tensor(0.0754), 'rougeLsum_fmeasure': tensor(0.0753), 'rougeLsum_precision': tensor(0.0752), 'rougeLsum_recall': tensor(0.0754)}
